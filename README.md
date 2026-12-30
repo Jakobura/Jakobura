@@ -4,7 +4,7 @@
 
 I develop physics-informed artificial intelligence, scientific machine learning and digital twins for scientific discovery, healthcare, materials innovation and cyber-physical systems. My research emphasizes reproducibility, explainability, and accessibility in resource-constrained environments.
 
-[ORCID](https://orcid.org/0000-0003-1990-9137) · [ResearchGate](https://www.researchgate.net/profile/John-Agumba) · [LinkedIn](https://www.linkedin.com/in/john-agumba-jakobura/) · [Academic portfolio](https://sites.google.com/view/john-agumba-portfolio) · [AfriRemoteLabs](https://www.afriremotelabs.com/)
+[ORCID](https://orcid.org/0000-0003-1990-9137) · [ResearchGate](https://www.researchgate.net/profile/John-Agumba) · [LinkedIn](https://www.linkedin.com/in/john-agumba-jakobura/) · [Research website](https://jakobura.github.io/) · [Academic portfolio](https://sites.google.com/view/john-agumba-portfolio) · [AfriRemoteLabs](https://www.afriremotelabs.com/)
 
 ## Research areas
 
