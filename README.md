@@ -25,6 +25,18 @@ I develop physics-informed artificial intelligence, scientific machine learning 
 | [AfriRemoteLabs](https://github.com/Jakobura/AfriRemoteLabs) | Remote scientific laboratories, scientific AI and digital health | Research initiative |
 | [HIV Prevalence Modeling](https://github.com/Jakobura/HIV-Prevalence-Modeling-for-Mbita-Subcounty) | Machine learning for public health modeling in Kenya | Synthetic-data demonstration; not validated epidemiological estimates |
 
+## Versioned software archives
+
+| Research software | Version | DOI |
+| --- | --- | --- |
+| [AI-TB Africa](https://github.com/Jakobura/AI-TB-Africa) | v0.1.0-rc.1 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25817587.svg)](https://doi.org/10.5281/zenodo.25817587) |
+| [AgNP Neural Digital Twin](https://github.com/Jakobura/AgNP-Neural-Digital-Twin) | v0.1.0-rc.1 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25817633.svg)](https://doi.org/10.5281/zenodo.25817633) |
+| [PolyCrystFormer](https://github.com/Jakobura/PolyCrystFormer) | v0.1.0 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25817631.svg)](https://doi.org/10.5281/zenodo.25817631) |
+| [PhysiMat-RAG](https://github.com/Jakobura/PhysiMat-RAG-Materials-Science) | v0.1.0-alpha.1 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25817627.svg)](https://doi.org/10.5281/zenodo.25817627) |
+| [HIV Prevalence Modeling](https://github.com/Jakobura/HIV-Prevalence-Modeling-for-Mbita-Subcounty) | v0.1.0-alpha.1 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25817629.svg)](https://doi.org/10.5281/zenodo.25817629) |
+
+Each DOI identifies a specific versioned research pre-release. These records do not imply independent model validation or new licenses.
+
 ## Selected publications and research data
 
 - **Explainable deep learning for tuberculosis detection from chest X-rays.** *BMJ Innovations* (2026). [Article DOI](https://doi.org/10.1136/bmjinnov-2026-001624) · [Research repository](https://github.com/Jakobura/AI-TB-Africa)
