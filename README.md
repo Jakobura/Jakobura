@@ -1,6 +1,6 @@
 # John Onyango Agumba, PhD
 
-**Physicist · Scientific AI Researcher · Computational Materials Scientist · AI/ML Developer**
+**Physicist · Scientific AI Researcher · Computational Materials Scientist · AI/ML Developer · Cyber-Physical Systems Analyst**
 
 I develop physics-informed artificial intelligence, scientific machine learning and digital twins for scientific discovery, healthcare, materials innovation and cyber-physical systems. My research emphasizes reproducibility, explainability, and accessibility in resource-constrained environments.
 
