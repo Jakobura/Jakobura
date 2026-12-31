@@ -1,18 +1,24 @@
-# John Onyango Agumba, PhD
+<p align="center">
+  <img src="assets/research-banner.svg" alt="John Onyango Agumba, PhD — scientific research and computational AI" width="100%" />
+</p>
 
 **Physicist · Scientific AI Researcher · Computational Materials Scientist · AI/ML Developer · Cyber-Physical Systems Analyst**
 
 I develop physics-informed artificial intelligence, scientific machine learning and digital twins for scientific discovery, healthcare, materials innovation and cyber-physical systems. My research emphasizes reproducibility, explainability, and accessibility in resource-constrained environments.
 
-[ORCID](https://orcid.org/0000-0003-1990-9137) · [ResearchGate](https://www.researchgate.net/profile/John-Agumba) · [LinkedIn](https://www.linkedin.com/in/john-agumba-jakobura/) · [Research website](https://jakobura.github.io/) · [Academic portfolio](https://sites.google.com/view/john-agumba-portfolio) · [AfriRemoteLabs](https://www.afriremotelabs.com/)
+[![ORCID](https://img.shields.io/badge/ORCID-557D16?style=flat-square)](https://orcid.org/0000-0003-1990-9137) [![ResearchGate](https://img.shields.io/badge/ResearchGate-087F72?style=flat-square)](https://www.researchgate.net/profile/John-Agumba) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/john-agumba-jakobura/) [![Research website](https://img.shields.io/badge/Research_website-102B46?style=flat-square)](https://jakobura.github.io/) [![Academic portfolio](https://img.shields.io/badge/Academic_portfolio-8054BF?style=flat-square)](https://sites.google.com/view/john-agumba-portfolio) [![AfriRemoteLabs](https://img.shields.io/badge/AfriRemoteLabs-9B6D14?style=flat-square)](https://www.afriremotelabs.com/)
 
 ## Research areas
 
-- Physics-informed neural networks, scientific machine learning and computational physics
-- Neural digital twins, materials informatics, polymer crystallization and nanotechnology
-- Explainable medical AI, diagnostic research and equitable digital health
-- Trustworthy agentic AI, scientific retrieval-augmented generation and cyber-physical security
-- Remote laboratories, scientific software and STEM education
+- ![Scientific AI](https://img.shields.io/badge/Scientific_AI-2463C5?style=flat-square) — Physics-informed neural networks, scientific machine learning and computational physics
+- ![Materials science](https://img.shields.io/badge/Materials_science-8054BF?style=flat-square) — Neural digital twins, materials informatics, polymer crystallization and nanotechnology
+- ![Digital health](https://img.shields.io/badge/Digital_health-15803D?style=flat-square) — Explainable medical AI, diagnostic research and equitable digital health
+- ![Cyber-physical systems](https://img.shields.io/badge/Cyber-physical_systems-B45309?style=flat-square) — Trustworthy agentic AI, scientific retrieval-augmented generation and cyber-physical security
+- ![Scientific infrastructure](https://img.shields.io/badge/Scientific_infrastructure-0F766E?style=flat-square) — Remote laboratories, scientific software and STEM education
+
+## Research software tools
+
+![Python](https://img.shields.io/badge/Python-326B9A?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-C05B21?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-B83E27?style=flat-square) ![Flutter](https://img.shields.io/badge/Flutter-0876A6?style=flat-square) ![Git](https://img.shields.io/badge/Git-AB462E?style=flat-square)
 
 ## Selected research software and data
 
@@ -43,10 +49,12 @@ Each DOI identifies a specific versioned research pre-release. These records do 
 - **A physics-chemistry-materials-informed neural digital twin for green-synthesized antibacterial silver nanoparticles.** *Applied Physics A* (2026). [Article DOI](https://doi.org/10.1007/s00339-026-10091-6) · [Dataset DOI](https://doi.org/10.5281/zenodo.21798480) · [Research repository](https://github.com/Jakobura/AgNP-Neural-Digital-Twin)
 - **Silver nanoparticle kinetics: plasmonic and quantum confinement modeling.** *Applied Physics A* (2026). [Article DOI](https://doi.org/10.1007/s00339-026-09291-x)
 
-## Collaborate
+## Research collaboration
 
 I welcome scientific collaboration, reproducibility studies, joint publications and interdisciplinary grant proposals on trustworthy scientific AI, digital twins, materials discovery, equitable healthcare and remote scientific infrastructure.
 
 If you are interested in a project, please open a relevant issue in its repository or connect through my academic profiles above. When using code or data, consult the repository's citation, licensing and data-access terms. Research prototypes are not necessarily validated for operational or clinical use.
+
+---
 
 **Open science. Reproducible research. Accessible technology.**
